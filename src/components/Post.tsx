@@ -1,5 +1,5 @@
 import type { Post as PostProps } from "../types/Post";
-import "./Post.css";
+import post from "./Post.module.css";
 
 const Post = ({
     title,
@@ -10,7 +10,7 @@ const Post = ({
     views,
 }: PostProps) => {
     return (
-        <div className="post">
+        <div className={post.post}>
             <h3 className="post-title">{title}</h3>
             <div className="post-meta">
                 <span className="post-author">By {author.name}</span>
